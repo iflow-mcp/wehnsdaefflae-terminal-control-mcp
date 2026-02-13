@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp_wehnsdaefflae-terminal-control-mcp = terminal_control_mcp.main:main_sync
